@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "bank_bot": "./agent.py:graph"
+  },
+  "env": ".env"
+}
